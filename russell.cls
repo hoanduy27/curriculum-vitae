@@ -725,15 +725,15 @@
 
 % Define an environment for cvitems(for cventry)
 \newenvironment{cvitems}{%
-  \vspace{-1.0mm}
+  \vspace{-0.5mm}
   \begin{justify}
   \begin{itemize}[leftmargin=2ex, nosep, noitemsep]
-    \setlength{\parskip}{7pt}
+    \setlength{\parskip}{5pt}
     \renewcommand{\labelitemi}{\bullet}
 }{%
   \end{itemize}
   \end{justify}
-  \vspace{1.0mm}
+  \vspace{-0.0mm}
 }
 
 

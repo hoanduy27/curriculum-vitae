@@ -1,0 +1,237 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{1}
+  \datalist[entry]{ydnt/global//global/global/global}
+    \entry{10.1007/978-3-031-46573-4_17}{inproceedings}{}{}
+      \name{author}{7}{}{%
+        {{hash=08a2cbc8c27d9f46132a1aea85a156c6}{%
+           family={Huynh},
+           familyi={H\bibinitperiod},
+           given={Nguyen\bibnamedelimb Hieu\bibnamedelima Nghia},
+           giveni={N\bibinitperiod\bibinitdelim H\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+        {{hash=54668dfe8537b31b8705c1cfdbb7470a}{%
+           family={Nguyen-Gia},
+           familyi={N\bibinithyphendelim G\bibinitperiod},
+           given={Huy},
+           giveni={H\bibinitperiod}}}%
+        {{hash=f72accb205c0277ba349c5aba17b7f1e}{%
+           family={Nguyen},
+           familyi={N\bibinitperiod},
+           given={Tran\bibnamedelimb Hoan\bibnamedelima Duy},
+           giveni={T\bibinitperiod\bibinitdelim H\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+        {{hash=0190dcb18488abf77564043b1c3255ee}{%
+           family={Nguyen},
+           familyi={N\bibinitperiod},
+           given={Vo\bibnamedelima Hoang\bibnamedelima Thi},
+           giveni={V\bibinitperiod\bibinitdelim H\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=2bbb747fde9b029ac7722ebf8c8ff1bf}{%
+           family={Huynh},
+           familyi={H\bibinitperiod},
+           given={Tuong\bibnamedelima Nguyen},
+           giveni={T\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+        {{hash=2c12e4df2ed5ef6690db53bdc52fab06}{%
+           family={Nguyen},
+           familyi={N\bibinitperiod},
+           given={Duc\bibnamedelima Dung},
+           giveni={D\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+        {{hash=72817d7e537699618aa6db72384d66cf}{%
+           family={Vo},
+           familyi={V\bibinitperiod},
+           given={Hung\bibnamedelima T.},
+           giveni={H\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+      }
+      \name{editor}{3}{}{%
+        {{hash=4450b637f800fadb58a5fb7bda3dc5a4}{%
+           family={Dao},
+           familyi={D\bibinitperiod},
+           given={Nhu-Ngoc},
+           giveni={N\bibinithyphendelim N\bibinitperiod}}}%
+        {{hash=b6fc62313e229cce9ff54394e39dae09}{%
+           family={Thinh},
+           familyi={T\bibinitperiod},
+           given={Tran\bibnamedelima Ngoc},
+           giveni={T\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+        {{hash=ec43c1136c3902f6ba2d9f3e6f1fd9b7}{%
+           family={Nguyen},
+           familyi={N\bibinitperiod},
+           given={Ngoc\bibnamedelima Thanh},
+           giveni={N\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cham}%
+      }
+      \list{publisher}{1}{%
+        {Springer Nature Switzerland}%
+      }
+      \strng{namehash}{605a6f03fa4f463090b4dbb6a79051dc}
+      \strng{fullhash}{b399329f76fe36a1fb7e3ae369428806}
+      \strng{fullhashraw}{b399329f76fe36a1fb7e3ae369428806}
+      \strng{bibnamehash}{b399329f76fe36a1fb7e3ae369428806}
+      \strng{authorbibnamehash}{b399329f76fe36a1fb7e3ae369428806}
+      \strng{authornamehash}{605a6f03fa4f463090b4dbb6a79051dc}
+      \strng{authorfullhash}{b399329f76fe36a1fb7e3ae369428806}
+      \strng{authorfullhashraw}{b399329f76fe36a1fb7e3ae369428806}
+      \strng{editorbibnamehash}{a46207e1c31c2fc72b7c4b545f965514}
+      \strng{editornamehash}{a46207e1c31c2fc72b7c4b545f965514}
+      \strng{editorfullhash}{a46207e1c31c2fc72b7c4b545f965514}
+      \strng{editorfullhashraw}{a46207e1c31c2fc72b7c4b545f965514}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Multi-Task Learning (MTL) has proven its effectiveness for decades. By combining certain related tasks, neural networks will likely perform better due to their inductive biases obtained from concrete tasks. Thus, many AI systems (such as GPT) have been developed based on MTL as the de facto solution. MTL has been applied early in the field of automatic speech recognition (ASR) and has made some significant advances. To continue this work and improve the performance of ASR systems, we propose an MTL-style method that addresses both tasks of automatic speech recognition and speech enhancement, where speech enhancement is used as an auxiliary task. We use Conformer acoustic model as the default architecture in this study, it is also modified to satisfy both tasks. The performance of the ASR task has improved by about 11.5{\%} on the VIVOS dataset and 10.2{\%} test other on the LibriSpeech 100 h by using the proposed method.}
+      \field{booktitle}{Intelligence of Things: Technologies and Applications}
+      \field{isbn}{978-3-031-46573-4}
+      \field{title}{Improving Automatic Speech Recognition via Joint Training with Speech Enhancement as Multi-task Learning}
+      \field{year}{2023}
+      \true{nocite}
+      \field{pages}{182\bibrangedash 191}
+      \range{pages}{10}
+    \endentry
+  \enddatalist
+\endrefsection
+
+\refsection{2}
+  \datalist[entry]{ydnt/global//global/global/global}
+    \entry{10013370}{inproceedings}{}{}
+      \name{author}{9}{}{%
+        {{hash=e88fbb9ff42a9cc9a3c76ee5853c8d6f}{%
+           family={Nghia},
+           familyi={N\bibinitperiod},
+           given={Huynh\bibnamedelimb Nguyen\bibnamedelima Hieu},
+           giveni={H\bibinitperiod\bibinitdelim N\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=541135ec17022080358411d5e16ada85}{%
+           family={Duy},
+           familyi={D\bibinitperiod},
+           given={Nguyen\bibnamedelimb Tran\bibnamedelima Hoan},
+           giveni={N\bibinitperiod\bibinitdelim T\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=6e8f6e5b785010b34757c856302af486}{%
+           family={Huy},
+           familyi={H\bibinitperiod},
+           given={Nguyen\bibnamedelima Gia},
+           giveni={N\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+        {{hash=b045eff293c0b295100a4a0d07d8c6d0}{%
+           family={Due},
+           familyi={D\bibinitperiod},
+           given={Nguyen\bibnamedelimb Mau\bibnamedelima Minh},
+           giveni={N\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=ca0caeb04fb41b2d825141ec917e3308}{%
+           family={Luan},
+           familyi={L\bibinitperiod},
+           given={Le\bibnamedelima Dinh},
+           giveni={L\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+        {{hash=af80fb1b902b56ba84038a95da80ca51}{%
+           family={Hao},
+           familyi={H\bibinitperiod},
+           given={Do\bibnamedelima Duc},
+           giveni={D\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+        {{hash=0fe00609dd0c1e6a6a3b73148405ee83}{%
+           family={Dung},
+           familyi={D\bibinitperiod},
+           given={Nguyen\bibnamedelima Duc},
+           giveni={N\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+        {{hash=769b8b5d0b153b086e4f55f96baa4782}{%
+           family={Hoang},
+           familyi={H\bibinitperiod},
+           given={Pham\bibnamedelima Minh},
+           giveni={P\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=19c6945f3f510a11e9e9fe47d9f11b66}{%
+           family={Hung},
+           familyi={H\bibinitperiod},
+           given={Vo\bibnamedelima T.},
+           giveni={V\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+      }
+      \strng{namehash}{ea34ee7cec7f694ed6e93b702809e0e4}
+      \strng{fullhash}{1cd8a431f5d06bfdf7455ed1ea146457}
+      \strng{fullhashraw}{1cd8a431f5d06bfdf7455ed1ea146457}
+      \strng{bibnamehash}{1cd8a431f5d06bfdf7455ed1ea146457}
+      \strng{authorbibnamehash}{1cd8a431f5d06bfdf7455ed1ea146457}
+      \strng{authornamehash}{ea34ee7cec7f694ed6e93b702809e0e4}
+      \strng{authorfullhash}{1cd8a431f5d06bfdf7455ed1ea146457}
+      \strng{authorfullhashraw}{1cd8a431f5d06bfdf7455ed1ea146457}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2022 9th NAFOSTED Conference on Information and Computer Science (NICS)}
+      \field{title}{Improving Automatic Speech Recognition for Low-Resource Language by Data Augmentation}
+      \field{year}{2022}
+      \true{nocite}
+      \field{pages}{159\bibrangedash 164}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1109/NICS56915.2022.10013370
+      \endverb
+    \endentry
+    \entry{Nguy2202:Evaluating}{inproceedings}{}{}
+      \name{author}{5}{}{%
+        {{hash=82be383d9a627e1fc9a68ab458fc1988}{%
+           family={Nguyen},
+           familyi={N\bibinitperiod},
+           given={Duy\bibnamedelimb Tran\bibnamedelima Hoan},
+           giveni={D\bibinitperiod\bibinitdelim T\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=4ae571d4f1f1cc8d1e8a801f7b90b7fc}{%
+           family={Pham},
+           familyi={P\bibinitperiod},
+           given={Duc\bibnamedelimb Duy\bibnamedelima Anh},
+           giveni={D\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=94c019c511c506823767cb959749539b}{%
+           family={Vu},
+           familyi={V\bibinitperiod},
+           given={Danh\bibnamedelima Thanh},
+           giveni={D\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=cc95e6c578744cd79a807b94ccd30045}{%
+           family={{Tran Ngoc Bao}},
+           familyi={T\bibinitperiod},
+           given={Duy},
+           giveni={D\bibinitperiod}}}%
+        {{hash=2bbb747fde9b029ac7722ebf8c8ff1bf}{%
+           family={{Huynh Tuong}},
+           familyi={H\bibinitperiod},
+           given={Nguyen},
+           giveni={N\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Johor Bahru, Malaysia}%
+      }
+      \strng{namehash}{ca099d12028a80f9c06c5238c42aafb2}
+      \strng{fullhash}{ef33a954d39a8a500f71ea32b510ff53}
+      \strng{fullhashraw}{ef33a954d39a8a500f71ea32b510ff53}
+      \strng{bibnamehash}{ef33a954d39a8a500f71ea32b510ff53}
+      \strng{authorbibnamehash}{ef33a954d39a8a500f71ea32b510ff53}
+      \strng{authornamehash}{ca099d12028a80f9c06c5238c42aafb2}
+      \strng{authorfullhash}{ef33a954d39a8a500f71ea32b510ff53}
+      \strng{authorfullhashraw}{ef33a954d39a8a500f71ea32b510ff53}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Sentiment analysis is one of the most important tasks in Natural Language Processing (NLP) field that has many applications. Sentiment analysis is especially needed in e-commerce, with customers having various kinds of opinions on different products. However, the data obtained can suffer from the imbalance among classes. To deal with this problem, various kinds of loss functions are used to re-weigh the contribution of each kind of example to the total loss value of the data. In this paper, we investigate and evaluate these specific kinds of loss functions, including cross entropy, cross entropy with Penalty Matrix and Focal loss. We study those loss functions applied to various kinds of models for Sentiment Analysis Challenge 2019. We also propose a new model for this task. Our experimental result surpasses the champion of this Challenge in negative f1-score. Our proposed model using Focal loss has achieved the highest macro f1-score, negative f1-score and accuracy of 93.46\%, 93.13\% and 93.47\%, respectively.}
+      \field{booktitle}{16th South East Asian Technical University Consortium (SEATUC) (SEATUC2022)}
+      \field{month}{2}
+      \field{title}{Evaluating Loss Functions Used for Imbalanced Dataset in Vietnamese Sentiment Analysis}
+      \field{year}{2022}
+      \true{nocite}
+      \keyw{sentiment analysis; loss function; focal loss}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

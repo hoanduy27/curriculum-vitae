@@ -19,26 +19,31 @@
       \begin{cvitems} % Description(s) of tasks/responsibilities
         \item \textbf{Automatic Speech Recognition}
         \begin{cvitems}
-            \item {Designing and implementing pipeline for \textbf{data labeling}, including \textbf{data selection}, \textbf{data cleansing}, \textbf{data transformation}.}
-            \item {Building Deep learning models for Automatic Speech Recognition (ASR) system for MAIKA assistant, using Pytorch (ESPNET and K2)}, achieving \textbf{25\% reduction in Word Error Rate} comparing to Wav2Vec2 model.
-            % \textbf{voice activity detection}, \textbf{speech recognition}, \textbf{streaming speech recognition}, \textbf{endpoint detection}. 
-            \item \textbf{Evaluating} various ASR models in \textbf{deployment}: Design and implement \textbf{query strategy} to collect logs from \textbf{multiple sources} (Kibana, Kafka, Label Studio) for reporting \textbf{metrics} (using Pandas) and \textbf{visualization} (using Matplotlib and Data Studio).
-            \item  Automating data labeling, model training, and evaluation processes using \textbf{Linux Shell} scripts, reducing manual effort.
+            \item Designed and implemented pipelines for \textbf{data labeling} and \textbf{model evaluation}, including data selection, cleansing, transformation, and collecting logs from multiple sources (Kibana, Kafka, Label Studio) for metrics reporting and visualization.
+            \item Built Deep learning models for Automatic Speech Recognition (ASR) system for MAIKA assistant using Pytorch (ESPNET and K2), achieving \textbf{25\% reduction in Word Error Rate} compared to Wav2Vec2 model.
+            \item Deploying an \textbf{end-of-turn detection model} using \textbf{Triton Inference Server} in conjunction with speech recognition and traditional VAD, achieving \textbf{5\% additional detection accuracy} with latency overhead on par with traditional approaches while ensuring real-time processing.\\
             % Positively \textbf{discussing} with team to design more efficient \textbf{data labeling} and \textbf{model evaluation} processes.\\\\  
         \end{cvitems}
-        \item \textbf{Talking Face Generation}\\
+        \item \textbf{Talking Face Generation}
         \begin{cvitems}
-            \item \textbf{Customizing} Wav2Lip model with temporal and spatial attention for better lip synthesizing, resulting 10\% relative improvement in naturalness (FID, LSE).
-            \item Building pipeline for \textbf{the objective evaluation of naturalness} of synthesized clip.
-            \item Implementing, deploying, and monitoring gRPC services for the talking face generation system that \textbf{ synthesizes facial images} from audio streams and face image. Successfully deployed the system to Google Kubernetes Engine (GKE) using CI/CD pipeline for continuous integration and delivery.
+            \item \textbf{Customized} Wav2Lip model with temporal and spatial attention for better lip synthesizing, resulting 10\% relative improvement in naturalness (FID, LSE).
+            \item Built pipeline for \textbf{the objective evaluation of naturalness} of synthesized clip.
+            \item Implemented, deployed, and monitored gRPC services for the talking face generation system that \textbf{ synthesizes facial images} from audio streams and face image. Successfully deployed the system to Google Kubernetes Engine (GKE) using CI/CD pipeline for continuous integration and delivery.\\
         \end{cvitems}
-        \item \textbf{Flow-based chatbot}\\
+        \item \textbf{BuddyOS Guardrails -- LLM Content Safety System}\\\\
+        Designing and implementing an \textbf{ensemble-based multilevel content safety framework} for LLM-based kid-focused application, addressing \textbf{harmful content} such as \textbf{violence, age-sensitive topic} across parent-supervised and child-direct interaction scenarios.
         \begin{cvitems}
-            \item In charge of the execution of the flow-based chatbot system using \textbf{LangChain} and \textbf{LangGraph}.
-            \item Proposing evaluation pipeline using ChatGPT and Human-in-the-Loop strategy.
-            \item Solving open-vocabulary intent detection problem without prompt, which decreases latency to 50\%.
-            \item Collaborating with DevOps team to deploy the service on AWS. 
+            \item Researching and implementing \textbf{harmful content detection methodology} using ensemble of classification models across safety categories.
+            \item Implementing \textbf{dynamic prompt engineering techniques} for safety enforcement, including policy-as-prompt mechanism and online system prompt patching to prevent engagement with detected harmful subjects while maintaining conversation quality and latency.
+            \item Engineered \textbf{end-to-end safety monitoring pipeline} with Celery-based async processing and Kibana visualization, providing parents and guardians with daily reports on policy violations, enabling informed oversight and proactive intervention in child-AI interactions.
         \end{cvitems}
+        % \item \textbf{Flow-based chatbot}\\
+        % \begin{cvitems}
+        %     \item In charge of the execution of the flow-based chatbot system using \textbf{LangChain} and \textbf{LangGraph}.
+        %     \item Proposing evaluation pipeline using ChatGPT and Human-in-the-Loop strategy.
+        %     \item Solving open-vocabulary intent detection problem without prompt, which decreases latency to 50\%.
+        %     \item Collaborating with DevOps team to deploy the service on AWS. 
+        % \end{cvitems}
       \end{cvitems}
     }
 
